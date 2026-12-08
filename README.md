@@ -44,10 +44,18 @@
 </p>
 <p align="center"><sub>Each building is one of my repos. The weather follows how much I coded this week.</sub></p>
 
+### 🗡️ Latest drop: TODO Dungeon
+
+<p align="center">
+  <a href="https://github.com/BisheshJoshi/TODO-Dungeon"><img src="https://raw.githubusercontent.com/BisheshJoshi/TODO-Dungeon/main/assets/example-board.svg" alt="TODO Dungeon board: TODO comments as monsters that level up with age" width="100%"/></a>
+</p>
+<p align="center"><sub>Open-source CLI + GitHub Action that turns your TODOs and FIXMEs into monsters that level up as they rot. Try it in any repo: <code>npx github:BisheshJoshi/TODO-Dungeon</code></sub></p>
+
 ### 🗺️ Quest log (things I've built)
 
 | | Project | What it is |
 |---|---|---|
+| ⚔️ | [**TODO Dungeon**](https://github.com/BisheshJoshi/TODO-Dungeon) | Turns TODO comments into monsters aged by git blame, with a pixel-art boss board and CI gates |
 | 🛡️ | [**AEGIS Cyber Range**](https://github.com/BisheshJoshi/aegis-cyber-range) | Autonomous attacker vs. defender in a sandboxed lab, turned into a visual teaching game |
 | 🦸 | [**FitRPG**](https://github.com/BisheshJoshi/FitRPG) | Fitness app where workouts give you XP, gold, badges and a "Laziness Tax" |
 | ⚡ | [**BitPulse**](https://github.com/BisheshJoshi/Bitpulse) | Crypto dashboard with live prices, candlestick charts and wallet connect |
