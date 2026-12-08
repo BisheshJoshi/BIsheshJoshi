@@ -1,0 +1,40 @@
+name: ⚔️ Daily world update
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # daily, just after midnight UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/rpg_card.py, scripts/world.py, .github/workflows/world.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render RPG card, badges and Repo Town
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python scripts/rpg_card.py "$OWNER" assets/rpg-card.svg
+          python scripts/world.py "$OWNER" assets
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/rpg-card.svg assets/badges.svg assets/town.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "⚔️ daily world update"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
