@@ -33,6 +33,7 @@
 | | Project | What it is |
 |---|---|---|
 | ⚔️ | [**TODO Dungeon**](https://github.com/BisheshJoshi/TODO-Dungeon) | Turns TODO comments into monsters aged by git blame, with a pixel-art boss board and CI gates |
+| 🐞 | [**flakehunt**](https://github.com/BisheshJoshi/flakehunt) | Hunts down flaky tests: reads JUnit XML from any runner, tracks pass/fail history and ranks flakes with likely causes |
 | 🛡️ | [**AEGIS Cyber Range**](https://github.com/BisheshJoshi/aegis-cyber-range) | Autonomous attacker vs. defender in a sandboxed lab, turned into a visual teaching game |
 | 🦸 | [**FitRPG**](https://github.com/BisheshJoshi/FitRPG) | Fitness app where workouts give you XP, gold, badges and a "Laziness Tax" |
 | ⚡ | [**BitPulse**](https://github.com/BisheshJoshi/Bitpulse) | Crypto dashboard with live prices, candlestick charts and wallet connect |
