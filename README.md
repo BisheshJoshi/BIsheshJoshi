@@ -22,6 +22,28 @@
 </p>
 <p align="center"><sub>Levels up automatically every day from my real GitHub activity. New quest daily.</sub></p>
 
+
+<p align="center">
+  <img src="assets/badges.svg" alt="Achievement badges unlocked from my GitHub activity" width="100%"/>
+</p>
+
+### 👹 Boss fight: help me defeat it!
+
+<p align="center">
+  <img src="assets/boss.svg" alt="Current boss, HP and battle log" width="100%"/>
+</p>
+<p align="center">
+  <a href="https://github.com/BisheshJoshi/BIsheshJoshi/issues/new?title=boss%3A+attack&body=Just+hit+%22Create%22+to+attack+%E2%9A%94%EF%B8%8F"><img src="https://img.shields.io/badge/%E2%9A%94%EF%B8%8F_ATTACK_THE_BOSS-e63946?style=for-the-badge" alt="Attack the boss"/></a>
+</p>
+<p align="center"><sub>Click attack, then hit "Create". A bot rolls your damage, updates the boss and replies. Land the final blow to get into the Hall of Slayers.</sub></p>
+
+### 🏙️ Repo Town
+
+<p align="center">
+  <img src="assets/town.svg" alt="Pixel town where each building is one of my repos; the weather follows my week" width="100%"/>
+</p>
+<p align="center"><sub>Each building is one of my repos. The weather follows how much I coded this week.</sub></p>
+
 ### 🗺️ Quest log (things I've built)
 
 | | Project | What it is |

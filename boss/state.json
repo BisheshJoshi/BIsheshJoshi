@@ -1,0 +1,13 @@
+{
+  "boss": {
+    "gen": 0,
+    "name": "The Merge Conflict",
+    "color": "#e63946",
+    "hp": 100,
+    "max_hp": 100
+  },
+  "log": [],
+  "slayers": [],
+  "defeated": 0,
+  "hits": {}
+}

@@ -1,0 +1,44 @@
+name: 👹 Boss fight
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+
+jobs:
+  attack:
+    if: startsWith(github.event.issue.title, 'boss:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Resolve the attack
+        env:
+          ATTACKER: ${{ github.event.issue.user.login }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: python scripts/boss.py attack "$ATTACKER" "$ISSUE"
+      - name: Commit the new battle state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add boss/state.json assets/boss.svg
+          git diff --cached --quiet || git commit -m "👹 boss hit by @$ATTACKER"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+        env:
+          ATTACKER: ${{ github.event.issue.user.login }}
+      - name: Reply and close the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file boss/reply.md
+          gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY"
