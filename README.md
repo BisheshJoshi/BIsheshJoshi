@@ -21,7 +21,7 @@
 ### 👹 Boss fight: help me defeat it!
 
 <p align="center">
-  <img src="assets/boss.svg?v=2" alt="Current boss, HP and battle log" width="100%"/>
+  <img src="https://raw.githubusercontent.com/BisheshJoshi/BIsheshJoshi/main/assets/boss.svg?v=3" alt="Current boss, HP and battle log" width="100%"/>
 </p>
 <p align="center">
   <a href="https://github.com/BisheshJoshi/BIsheshJoshi/issues/new?title=boss%3A+attack&body=Just+hit+%22Create%22+to+attack+%E2%9A%94%EF%B8%8F"><img src="https://img.shields.io/badge/%E2%9A%94%EF%B8%8F_ATTACK_THE_BOSS-e63946?style=for-the-badge" alt="Attack the boss"/></a>
