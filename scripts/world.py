@@ -215,7 +215,7 @@ def render_town(user, login, today):
 
     commits = {c["repository"]["name"]: c["contributions"]["totalCount"]
                for c in user["contributionsCollection"]["commitContributionsByRepository"]}
-    repos = user["repositories"]["nodes"][:10]
+    repos = [r for r in user["repositories"]["nodes"] if r["name"].lower() != login.lower()][:10]
     n = max(1, len(repos))
     slot = (W - 60) / n
     bw = min(62, slot - 14)
@@ -227,7 +227,7 @@ def render_town(user, login, today):
     buildings = []
     for i, r in enumerate(repos):
         c = commits.get(r["name"], 0)
-        h = int(46 + min(124, math.sqrt(c) * 14))
+        h = int(46 + min(124, math.sqrt(c) * 22))
         x = 30 + i * slot + (slot - bw) / 2
         y = GROUND - h
         color = (r.get("primaryLanguage") or {}).get("color") or "#7a7f99"
