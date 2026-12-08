@@ -157,6 +157,20 @@ def render(state):
 '''
 
 
+def bump_readme(version):
+    """Give the boss image a new URL after each hit so GitHub's image cache can't serve a stale one."""
+    import re
+    path = os.path.join(ROOT, "README.md")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    new = re.sub(r'assets/boss\.svg(\?v=\d+)?"', f'assets/boss.svg?v={version}"', text)
+    if new != text:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+
+
 def main():
     state = load()
     if len(sys.argv) >= 4 and sys.argv[1] == "attack":
@@ -167,6 +181,7 @@ def main():
         print(reply)
     elif not os.path.exists(STATE):
         save(state)
+    bump_readme(len(state["log"]) + 100 * state["defeated"])
     os.makedirs(os.path.dirname(SVG), exist_ok=True)
     with open(SVG, "w", encoding="utf-8") as f:
         f.write(render(state))
