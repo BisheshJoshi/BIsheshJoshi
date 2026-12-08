@@ -32,6 +32,7 @@
 
 | | Project | What it is |
 |---|---|---|
+| ⚔️ | [**TODO Dungeon**](https://github.com/BisheshJoshi/TODO-Dungeon) | Turns TODO comments into monsters aged by git blame, with a pixel-art boss board and CI gates |
 | 🛡️ | [**AEGIS Cyber Range**](https://github.com/BisheshJoshi/aegis-cyber-range) | Autonomous attacker vs. defender in a sandboxed lab, turned into a visual teaching game |
 | 🦸 | [**FitRPG**](https://github.com/BisheshJoshi/FitRPG) | Fitness app where workouts give you XP, gold, badges and a "Laziness Tax" |
 | ⚡ | [**BitPulse**](https://github.com/BisheshJoshi/Bitpulse) | Crypto dashboard with live prices, candlestick charts and wallet connect |
@@ -39,6 +40,13 @@
 | 🖋️ | [**Shaolink Tattoo**](https://github.com/BisheshJoshi/shaolink-tattoo-site) | Website for a London tattoo studio, built with Astro |
 
 ### 🎒 Explore the world
+
+<details>
+<summary><b>🗡️ TODO Dungeon</b>: my open-source tool that turns TODOs into monsters</summary>
+<br/>
+<p align="center"><a href="https://github.com/BisheshJoshi/TODO-Dungeon"><img src="https://raw.githubusercontent.com/BisheshJoshi/TODO-Dungeon/main/assets/example-board.svg" alt="TODO Dungeon board: TODO comments as monsters that level up with age" width="100%"/></a></p>
+<p align="center"><sub>Try it in any repo: <code>npx github:BisheshJoshi/TODO-Dungeon</code></sub></p>
+</details>
 
 <details>
 <summary><b>🏆 Achievements</b>: badges I've unlocked (and the ones still locked)</summary>
