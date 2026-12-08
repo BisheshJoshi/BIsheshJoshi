@@ -3,7 +3,7 @@
     "gen": 0,
     "name": "The Merge Conflict",
     "color": "#e63946",
-    "hp": 58,
+    "hp": 48,
     "max_hp": 100
   },
   "log": [
@@ -13,11 +13,19 @@
       "crit": true,
       "move": "force-pushed",
       "at": "2026-12-08T11:54:53.016875+00:00"
+    },
+    {
+      "who": "smritishresthaa",
+      "dmg": 10,
+      "crit": false,
+      "move": "semicolon-yeeted",
+      "at": "2026-12-08T12:24:50.730408+00:00"
     }
   ],
   "slayers": [],
   "defeated": 0,
   "hits": {
-    "BisheshJoshi": 1
+    "BisheshJoshi": 1,
+    "smritishresthaa": 1
   }
 }
