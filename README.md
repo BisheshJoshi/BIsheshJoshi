@@ -39,12 +39,14 @@
 | 🤖 | [**AdGuardian Bot**](https://github.com/BisheshJoshi/AdGuardian-Bot) | Discord bot that sniffs out spam and self-promo with escalating penalties |
 | 🖋️ | [**Shaolink Tattoo**](https://github.com/BisheshJoshi/shaolink-tattoo-site) | Website for a London tattoo studio, built with Astro |
 
-### 🗡️ TODO Dungeon: my open-source tool that turns TODOs into monsters
-
-<p align="center"><a href="https://github.com/BisheshJoshi/TODO-Dungeon"><img src="https://raw.githubusercontent.com/BisheshJoshi/TODO-Dungeon/main/assets/example-board.svg" alt="TODO Dungeon board: TODO comments as monsters that level up with age" width="100%"/></a></p>
-<p align="center"><sub>Try it in any repo: <code>npx github:BisheshJoshi/TODO-Dungeon</code></sub></p>
-
 ### 🎒 Explore the world
+
+<details>
+<summary><b>🗡️ TODO Dungeon</b>: a live scan of the TODOs lurking in my AEGIS repo</summary>
+<br/>
+<p align="center"><a href="https://github.com/BisheshJoshi/TODO-Dungeon"><img src="assets/todo-dungeon.svg" alt="TODO Dungeon board: real TODO comments in aegis-cyber-range as monsters" width="100%"/></a></p>
+<p align="center"><sub>Re-scanned daily by <a href="https://github.com/BisheshJoshi/TODO-Dungeon">TODO Dungeon</a>, my open-source tool. Try it on your repo: <code>npx github:BisheshJoshi/TODO-Dungeon</code></sub></p>
+</details>
 
 <details>
 <summary><b>🏆 Achievements</b>: badges I've unlocked (and the ones still locked)</summary>

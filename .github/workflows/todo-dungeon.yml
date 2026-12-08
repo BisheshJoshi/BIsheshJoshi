@@ -1,0 +1,40 @@
+name: 🗡️ TODO Dungeon scan
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/todo-dungeon.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: BisheshJoshi/aegis-cyber-range
+          path: .scan/aegis-cyber-range
+          fetch-depth: 0 # full history so monsters get their real age
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scan the dungeon
+        run: npx --yes github:BisheshJoshi/TODO-Dungeon .scan/aegis-cyber-range --name aegis-cyber-range --svg assets/todo-dungeon.svg
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/todo-dungeon.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "🗡️ daily dungeon scan"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
