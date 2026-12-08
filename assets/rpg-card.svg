@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
+<style>
+  .t { font: 700 22px 'Segoe UI', Ubuntu, sans-serif; fill: #f8f9fa; }
+  .sub { font: 600 14px 'Segoe UI', Ubuntu, sans-serif; fill: #f4b942; }
+  .lbl { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #a9b1d6; letter-spacing: 1px; }
+  .val { font: 700 18px 'Segoe UI', Ubuntu, sans-serif; fill: #f8f9fa; }
+  .small { font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: #c0caf5; }
+  .quest { font: italic 600 13px 'Segoe UI', Ubuntu, sans-serif; fill: #f8f9fa; }
+  .bob { animation: bob 1.6s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .fill { animation: grow 1.4s ease-out both; transform-box: fill-box; transform-origin: left; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .wk { animation: rise .8s ease-out both; transform-box: fill-box; transform-origin: bottom; }
+  @keyframes rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  .spark { animation: twinkle 2s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+  .shadow { animation: shadow 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes shadow { 0%,100% { transform: scaleX(1); opacity:.5 } 50% { transform: scaleX(.75); opacity:.25 } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1a1b2e"/><stop offset="1" stop-color="#2b1530"/>
+  </linearGradient>
+  <linearGradient id="xp" x1="0" x2="1"><stop offset="0" stop-color="#f4b942"/><stop offset="1" stop-color="#f77f00"/></linearGradient>
+  <linearGradient id="hp" x1="0" x2="1"><stop offset="0" stop-color="#e63946"/><stop offset="1" stop-color="#ff6b81"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="838" height="258" rx="16" fill="url(#bg)" stroke="#f4b942" stroke-opacity=".5" stroke-width="2"/>
+<circle class="spark" cx="40" cy="40" r="2" fill="#f4b942"/>
+<circle class="spark" style="animation-delay:.7s" cx="200" cy="30" r="1.5" fill="#4cc9f0"/>
+<circle class="spark" style="animation-delay:1.3s" cx="180" cy="225" r="2" fill="#f4b942"/>
+
+<ellipse class="shadow" cx="110" cy="214" rx="48" ry="7" fill="#000"/>
+<g class="bob"><rect x="70" y="70" width="10" height="10" fill="#f4b942"/><rect x="140" y="70" width="10" height="10" fill="#f4b942"/><rect x="60" y="80" width="10" height="10" fill="#f4b942"/><rect x="70" y="80" width="10" height="10" fill="#f4b942"/><rect x="90" y="80" width="10" height="10" fill="#e63946"/><rect x="100" y="80" width="10" height="10" fill="#e63946"/><rect x="110" y="80" width="10" height="10" fill="#e63946"/><rect x="120" y="80" width="10" height="10" fill="#e63946"/><rect x="140" y="80" width="10" height="10" fill="#f4b942"/><rect x="150" y="80" width="10" height="10" fill="#f4b942"/><rect x="60" y="90" width="10" height="10" fill="#f4b942"/><rect x="70" y="90" width="10" height="10" fill="#e63946"/><rect x="80" y="90" width="10" height="10" fill="#e63946"/><rect x="90" y="90" width="10" height="10" fill="#e63946"/><rect x="100" y="90" width="10" height="10" fill="#e63946"/><rect x="110" y="90" width="10" height="10" fill="#e63946"/><rect x="120" y="90" width="10" height="10" fill="#e63946"/><rect x="130" y="90" width="10" height="10" fill="#e63946"/><rect x="140" y="90" width="10" height="10" fill="#e63946"/><rect x="150" y="90" width="10" height="10" fill="#f4b942"/><rect x="50" y="100" width="10" height="10" fill="#e63946"/><rect x="60" y="100" width="10" height="10" fill="#e63946"/><rect x="70" y="100" width="10" height="10" fill="#e63946"/><rect x="80" y="100" width="10" height="10" fill="#e63946"/><rect x="90" y="100" width="10" height="10" fill="#e63946"/><rect x="100" y="100" width="10" height="10" fill="#e63946"/><rect x="110" y="100" width="10" height="10" fill="#e63946"/><rect x="120" y="100" width="10" height="10" fill="#e63946"/><rect x="130" y="100" width="10" height="10" fill="#e63946"/><rect x="140" y="100" width="10" height="10" fill="#e63946"/><rect x="150" y="100" width="10" height="10" fill="#e63946"/><rect x="160" y="100" width="10" height="10" fill="#e63946"/><rect x="50" y="110" width="10" height="10" fill="#e63946"/><rect x="60" y="110" width="10" height="10" fill="#e63946"/><rect x="70" y="110" width="10" height="10" fill="#f8f9fa"/><rect x="80" y="110" width="10" height="10" fill="#f8f9fa"/><rect x="90" y="110" width="10" height="10" fill="#e63946"/><rect x="100" y="110" width="10" height="10" fill="#e63946"/><rect x="110" y="110" width="10" height="10" fill="#e63946"/><rect x="120" y="110" width="10" height="10" fill="#e63946"/><rect x="130" y="110" width="10" height="10" fill="#f8f9fa"/><rect x="140" y="110" width="10" height="10" fill="#f8f9fa"/><rect x="150" y="110" width="10" height="10" fill="#e63946"/><rect x="160" y="110" width="10" height="10" fill="#e63946"/><rect x="50" y="120" width="10" height="10" fill="#e63946"/><rect x="60" y="120" width="10" height="10" fill="#e63946"/><rect x="70" y="120" width="10" height="10" fill="#f8f9fa"/><rect x="80" y="120" width="10" height="10" fill="#1d1d2c"/><rect x="90" y="120" width="10" height="10" fill="#e63946"/><rect x="100" y="120" width="10" height="10" fill="#e63946"/><rect x="110" y="120" width="10" height="10" fill="#e63946"/><rect x="120" y="120" width="10" height="10" fill="#e63946"/><rect x="130" y="120" width="10" height="10" fill="#1d1d2c"/><rect x="140" y="120" width="10" height="10" fill="#f8f9fa"/><rect x="150" y="120" width="10" height="10" fill="#e63946"/><rect x="160" y="120" width="10" height="10" fill="#e63946"/><rect x="50" y="130" width="10" height="10" fill="#e63946"/><rect x="60" y="130" width="10" height="10" fill="#e63946"/><rect x="70" y="130" width="10" height="10" fill="#e63946"/><rect x="80" y="130" width="10" height="10" fill="#e63946"/><rect x="90" y="130" width="10" height="10" fill="#e63946"/><rect x="100" y="130" width="10" height="10" fill="#f4b942"/><rect x="110" y="130" width="10" height="10" fill="#f4b942"/><rect x="120" y="130" width="10" height="10" fill="#e63946"/><rect x="130" y="130" width="10" height="10" fill="#e63946"/><rect x="140" y="130" width="10" height="10" fill="#e63946"/><rect x="150" y="130" width="10" height="10" fill="#e63946"/><rect x="160" y="130" width="10" height="10" fill="#e63946"/><rect x="50" y="140" width="10" height="10" fill="#e63946"/><rect x="60" y="140" width="10" height="10" fill="#e63946"/><rect x="70" y="140" width="10" height="10" fill="#e63946"/><rect x="80" y="140" width="10" height="10" fill="#e63946"/><rect x="90" y="140" width="10" height="10" fill="#e63946"/><rect x="100" y="140" width="10" height="10" fill="#e63946"/><rect x="110" y="140" width="10" height="10" fill="#e63946"/><rect x="120" y="140" width="10" height="10" fill="#e63946"/><rect x="130" y="140" width="10" height="10" fill="#e63946"/><rect x="140" y="140" width="10" height="10" fill="#e63946"/><rect x="150" y="140" width="10" height="10" fill="#e63946"/><rect x="160" y="140" width="10" height="10" fill="#e63946"/><rect x="50" y="150" width="10" height="10" fill="#e63946"/><rect x="60" y="150" width="10" height="10" fill="#f8f9fa"/><rect x="70" y="150" width="10" height="10" fill="#1d1d2c"/><rect x="80" y="150" width="10" height="10" fill="#f8f9fa"/><rect x="90" y="150" width="10" height="10" fill="#1d1d2c"/><rect x="100" y="150" width="10" height="10" fill="#f8f9fa"/><rect x="110" y="150" width="10" height="10" fill="#1d1d2c"/><rect x="120" y="150" width="10" height="10" fill="#f8f9fa"/><rect x="130" y="150" width="10" height="10" fill="#1d1d2c"/><rect x="140" y="150" width="10" height="10" fill="#f8f9fa"/><rect x="150" y="150" width="10" height="10" fill="#e63946"/><rect x="160" y="150" width="10" height="10" fill="#e63946"/><rect x="60" y="160" width="10" height="10" fill="#e63946"/><rect x="70" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="80" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="90" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="100" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="110" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="120" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="130" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="140" y="160" width="10" height="10" fill="#f8f9fa"/><rect x="150" y="160" width="10" height="10" fill="#e63946"/><rect x="70" y="170" width="10" height="10" fill="#e63946"/><rect x="80" y="170" width="10" height="10" fill="#e63946"/><rect x="90" y="170" width="10" height="10" fill="#e63946"/><rect x="100" y="170" width="10" height="10" fill="#e63946"/><rect x="110" y="170" width="10" height="10" fill="#e63946"/><rect x="120" y="170" width="10" height="10" fill="#e63946"/><rect x="130" y="170" width="10" height="10" fill="#e63946"/><rect x="140" y="170" width="10" height="10" fill="#e63946"/><rect x="80" y="180" width="10" height="10" fill="#f4b942"/><rect x="90" y="180" width="10" height="10" fill="#f4b942"/><rect x="120" y="180" width="10" height="10" fill="#f4b942"/><rect x="130" y="180" width="10" height="10" fill="#f4b942"/></g>
+<text x="110" y="52" text-anchor="middle" class="lbl">LV 16</text>
+
+<text x="230" y="50" class="t">BisheshJoshi</text>
+<text x="230" y="72" class="sub">Adventurer Code Mage</text>
+
+<text x="230" y="104" class="lbl">XP  9,355</text>
+<rect x="320" y="93" width="240" height="12" rx="6" fill="#ffffff" fill-opacity=".1"/>
+<rect class="fill" x="320" y="93" width="68" height="12" rx="6" fill="url(#xp)"/>
+
+<text x="230" y="128" class="lbl">STREAK</text>
+<rect x="320" y="117" width="240" height="12" rx="6" fill="#ffffff" fill-opacity=".1"/>
+<rect class="fill" style="animation-delay:.2s" x="320" y="117" width="40" height="12" rx="6" fill="url(#hp)"/>
+<text x="568" y="128" class="small">5d (best 14)</text>
+
+<text x="230" y="165" class="lbl">COMMITS / YR</text><text x="230" y="188" class="val">928</text>
+<text x="350" y="165" class="lbl">REPOS</text><text x="350" y="188" class="val">14</text>
+<text x="430" y="165" class="lbl">STARS</text><text x="430" y="188" class="val">3</text>
+
+<text x="230" y="230" class="lbl">SKILLS</text>
+<g transform="translate(-170 0)"><circle cx="470" cy="226" r="5" fill="#3572A5"/><text x="480" y="230" class="small">Python 53%</text><circle cx="565" cy="226" r="5" fill="#f1e05a"/><text x="575" y="230" class="small">JavaScript 32%</text><circle cx="685" cy="226" r="5" fill="#3178c6"/><text x="695" y="230" class="small">TypeScript 16%</text></g>
+
+<text x="650" y="140" class="lbl">LAST 7 DAYS</text>
+<rect class="wk" style="animation-delay:0.0s" x="650" y="167" width="14" height="33" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.1s" x="672" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.2s" x="694" y="183" width="14" height="17" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.3s" x="716" y="150" width="14" height="50" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.4s" x="738" y="167" width="14" height="33" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.5s" x="760" y="150" width="14" height="50" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.6s" x="782" y="172" width="14" height="28" rx="2" fill="#f4b942"/>
+
+<rect x="520" y="22" width="300" height="56" rx="10" fill="#000" fill-opacity=".25"/>
+<text x="534" y="44" class="lbl">⚔ TODAY'S QUEST</text>
+<text x="534" y="66" class="quest">Push to a side project</text>
+</svg>
