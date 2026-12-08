@@ -2,29 +2,20 @@
   <img src="assets/header.svg" alt="Hey there, I'm Bishesh Joshi" width="100%"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/BisheshJoshi?tab=repositories"><img src="https://img.shields.io/badge/repos-explore-e63946?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repos"/></a>
-  <img src="https://komarev.com/ghpvc/?username=BisheshJoshi&color=f4b942&style=for-the-badge&label=profile+views" alt="Profile views"/>
-</p>
-
 ### 🧭 About me
 
-- 🎓 Computer Science student in the UK, final year
-- 🛡️ Building **AEGIS**, an AI attacker vs. AI defender cyber-range for teaching security
+- 🎓 Final-year Computer Science student in the UK, building **AEGIS**, an AI attacker vs. AI defender cyber-range
 - 🎮 I like turning everyday stuff into games (yes, even push-ups)
 - 🤖 Also make Discord bots, dashboards and websites for real clients
-- 💬 Ask me about: games, security, or why your bot keeps getting rate-limited
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vite,astro,rust,tauri,docker,git&perline=10" alt="My tech stack" height="36"/>
+</p>
 
 ### ⚔️ Character sheet
 
 <p align="center">
   <img src="assets/rpg-card.svg" alt="My GitHub stats as an RPG character card" width="100%"/>
-</p>
-<p align="center"><sub>Levels up automatically every day from my real GitHub activity. New quest daily.</sub></p>
-
-
-<p align="center">
-  <img src="assets/badges.svg" alt="Achievement badges unlocked from my GitHub activity" width="100%"/>
 </p>
 
 ### 👹 Boss fight: help me defeat it!
@@ -34,17 +25,10 @@
 </p>
 <p align="center">
   <a href="https://github.com/BisheshJoshi/BIsheshJoshi/issues/new?title=boss%3A+attack&body=Just+hit+%22Create%22+to+attack+%E2%9A%94%EF%B8%8F"><img src="https://img.shields.io/badge/%E2%9A%94%EF%B8%8F_ATTACK_THE_BOSS-e63946?style=for-the-badge" alt="Attack the boss"/></a>
+  <br/><sub>Click attack, then hit "Create". Land the final blow to join the Hall of Slayers.</sub>
 </p>
-<p align="center"><sub>Click attack, then hit "Create". A bot rolls your damage, updates the boss and replies. Land the final blow to get into the Hall of Slayers.</sub></p>
 
-### 🏙️ Repo Town
-
-<p align="center">
-  <img src="assets/town.svg" alt="Pixel town where each building is one of my repos; the weather follows my week" width="100%"/>
-</p>
-<p align="center"><sub>Each building is one of my repos. The weather follows how much I coded this week.</sub></p>
-
-### 🗺️ Quest log (things I've built)
+### 🗺️ Quest log
 
 | | Project | What it is |
 |---|---|---|
@@ -54,14 +38,23 @@
 | 🤖 | [**AdGuardian Bot**](https://github.com/BisheshJoshi/AdGuardian-Bot) | Discord bot that sniffs out spam and self-promo with escalating penalties |
 | 🖋️ | [**Shaolink Tattoo**](https://github.com/BisheshJoshi/shaolink-tattoo-site) | Website for a London tattoo studio, built with Astro |
 
-### 🧰 Inventory
+### 🎒 Explore the world
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vite,astro,rust,tauri,html,css,docker,git&perline=12" alt="My tech stack"/>
-</p>
+<details>
+<summary><b>🏆 Achievements</b>: badges I've unlocked (and the ones still locked)</summary>
+<br/>
+<p align="center"><img src="assets/badges.svg" alt="Achievement badges unlocked from my GitHub activity" width="100%"/></p>
+</details>
 
-### 🐍 Watch the snake eat my commits
+<details>
+<summary><b>🏙️ Repo Town</b>: every repo is a building, and the weather follows my week</summary>
+<br/>
+<p align="center"><img src="assets/town.svg" alt="Pixel town where each building is one of my repos" width="100%"/></p>
+</details>
 
+<details>
+<summary><b>🐍 The snake</b>: watch it eat my contribution graph</summary>
+<br/>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BisheshJoshi/BIsheshJoshi/output/snake-dark.svg"/>
@@ -69,5 +62,6 @@
     <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/BisheshJoshi/BIsheshJoshi/output/snake.svg"/>
   </picture>
 </p>
+</details>
 
-<p align="center"><sub>Thanks for stopping by. Go push something today ✌️</sub></p>
+<p align="center"><sub>Thanks for stopping by ✌️ <img src="https://komarev.com/ghpvc/?username=BisheshJoshi&color=f4b942&style=flat-square&label=visitors" alt="Profile views" align="center"/></sub></p>
