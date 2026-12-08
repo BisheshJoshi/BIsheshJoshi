@@ -39,14 +39,12 @@
 | 🤖 | [**AdGuardian Bot**](https://github.com/BisheshJoshi/AdGuardian-Bot) | Discord bot that sniffs out spam and self-promo with escalating penalties |
 | 🖋️ | [**Shaolink Tattoo**](https://github.com/BisheshJoshi/shaolink-tattoo-site) | Website for a London tattoo studio, built with Astro |
 
-### 🎒 Explore the world
+### 🗡️ TODO Dungeon: my open-source tool that turns TODOs into monsters
 
-<details>
-<summary><b>🗡️ TODO Dungeon</b>: my open-source tool that turns TODOs into monsters</summary>
-<br/>
 <p align="center"><a href="https://github.com/BisheshJoshi/TODO-Dungeon"><img src="https://raw.githubusercontent.com/BisheshJoshi/TODO-Dungeon/main/assets/example-board.svg" alt="TODO Dungeon board: TODO comments as monsters that level up with age" width="100%"/></a></p>
 <p align="center"><sub>Try it in any repo: <code>npx github:BisheshJoshi/TODO-Dungeon</code></sub></p>
-</details>
+
+### 🎒 Explore the world
 
 <details>
 <summary><b>🏆 Achievements</b>: badges I've unlocked (and the ones still locked)</summary>
