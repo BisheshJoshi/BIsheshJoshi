@@ -36,26 +36,26 @@
 <text x="230" y="50" class="t">BisheshJoshi</text>
 <text x="230" y="72" class="sub">Apprentice Type Paladin</text>
 
-<text x="230" y="104" class="lbl">XP  2,500</text>
+<text x="230" y="104" class="lbl">XP  2,520</text>
 <rect x="320" y="93" width="240" height="12" rx="6" fill="#ffffff" fill-opacity=".1"/>
-<rect class="fill" x="320" y="93" width="216" height="12" rx="6" fill="url(#xp)"/>
+<rect class="fill" x="320" y="93" width="224" height="12" rx="6" fill="url(#xp)"/>
 
 <text x="230" y="128" class="lbl">STREAK</text>
 <rect x="320" y="117" width="240" height="12" rx="6" fill="#ffffff" fill-opacity=".1"/>
 <rect class="fill" style="animation-delay:.2s" x="320" y="117" width="8" height="12" rx="6" fill="url(#hp)"/>
 <text x="568" y="128" class="small">1d (best 7)</text>
 
-<text x="230" y="165" class="lbl">COMMITS / YR</text><text x="230" y="188" class="val">245</text>
+<text x="230" y="165" class="lbl">COMMITS / YR</text><text x="230" y="188" class="val">247</text>
 <text x="350" y="165" class="lbl">REPOS</text><text x="350" y="188" class="val">17</text>
 <text x="430" y="165" class="lbl">STARS</text><text x="430" y="188" class="val">2</text>
 
 <text x="230" y="230" class="lbl">SKILLS</text>
-<g transform="translate(-170 0)"><circle cx="470" cy="226" r="5" fill="#3178c6"/><text x="480" y="230" class="small">TypeScript 43%</text><circle cx="590" cy="226" r="5" fill="#f1e05a"/><text x="600" y="230" class="small">JavaScript 19%</text><circle cx="710" cy="226" r="5" fill="#663399"/><text x="720" y="230" class="small">CSS 17%</text></g>
+<g transform="translate(-170 0)"><circle cx="470" cy="226" r="5" fill="#3178c6"/><text x="480" y="230" class="small">TypeScript 44%</text><circle cx="590" cy="226" r="5" fill="#f1e05a"/><text x="600" y="230" class="small">JavaScript 19%</text><circle cx="710" cy="226" r="5" fill="#663399"/><text x="720" y="230" class="small">CSS 17%</text></g>
 
 <text x="650" y="140" class="lbl">LAST 7 DAYS</text>
-<rect class="wk" style="animation-delay:0.0s" x="650" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.1s" x="672" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.2s" x="694" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.3s" x="716" y="150" width="14" height="50" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.4s" x="738" y="182" width="14" height="18" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.5s" x="760" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.6s" x="782" y="193" width="14" height="7" rx="2" fill="#f4b942"/>
+<rect class="wk" style="animation-delay:0.0s" x="650" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.1s" x="672" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.2s" x="694" y="150" width="14" height="50" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.3s" x="716" y="182" width="14" height="18" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.4s" x="738" y="194" width="14" height="6" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.5s" x="760" y="190" width="14" height="10" rx="2" fill="#4cc9f0"/><rect class="wk" style="animation-delay:0.6s" x="782" y="194" width="14" height="6" rx="2" fill="#f4b942"/>
 
 <rect x="520" y="22" width="300" height="56" rx="10" fill="#000" fill-opacity=".25"/>
 <text x="534" y="44" class="lbl">⚔ TODAY'S QUEST</text>
-<text x="534" y="66" class="quest">Push to a side project</text>
+<text x="534" y="66" class="quest">Slay one bug before lunch</text>
 </svg>
